@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lara Grabinski | Licenciada en Ciencias Químicas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#0F4C5C;
+    --secondary:#1B263B;
+    --accent:#3BA99C;
+    --light:#F8F9FA;
+    --text:#2D3436;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:var(--text);
+    line-height:1.6;
+}
+
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.logo{
+    font-weight:700;
+    color:var(--primary);
+    font-size:1.2rem;
+}
+
+.nav-menu{
+    display:flex;
+    gap:25px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:var(--secondary);
+    font-weight:500;
+}
+
+.hero{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0F4C5C,#1B263B);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero h2{
+    font-weight:300;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:var(--accent);
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:90px 25px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    color:var(--secondary);
+    font-size:2.4rem;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:var(--primary);
+}
+
+.metrics{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.metric{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:30px;
+    border-radius:15px;
+}
+
+.metric h3{
+    font-size:2rem;
+}
+
+.timeline{
+    border-left:4px solid var(--accent);
+    padding-left:25px;
+}
+
+.timeline-item{
+    margin-bottom:35px;
+}
+
+.timeline-item h3{
+    color:var(--primary);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:var(--accent);
+    color:white;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+.contact{
+    background:var(--secondary);
+    color:white;
+    text-align:center;
+}
+
+.contact a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer{
+    padding:25px;
+    text-align:center;
+    background:#111827;
+    color:white;
+}
+
+@media(max-width:768px){
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:2.6rem;
+}
+
+.nav-menu{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">Lara Grabinski</div>
+
+<div class="nav-menu">
+<a href="#sobre">Sobre mí</a>
+<a href="#valor">Valor</a>
+<a href="#especializacion">Especialización</a>
+<a href="#trayectoria">Trayectoria</a>
+<a href="#ia">IA</a>
+<a href="#contacto">Contacto</a>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>LARA GRABINSKI</h1>
+
+<h2>Transformando conocimiento científico en productos confiables</h2>
+
+<p>
+Licenciada en Ciencias Químicas especializada en Calidad,
+Desarrollo Cosmético, Seguridad Cosmética,
+Asuntos Regulatorios, Docencia e Innovación.
+</p>
+
+<a href="#sobre" class="btn btn-primary">
+Conocé más
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="sobre">
+
+<h2 class="section-title">Sobre mí</h2>
+
+<div class="about">
+
+<div>
+
+<p>
+Creo en el poder de la ciencia para generar soluciones seguras,
+eficaces y sostenibles.
+</p>
+
+<br>
+
+<p>
+Mi trayectoria integra conocimiento técnico, liderazgo,
+innovación y mejora continua, conectando calidad,
+desarrollo cosmético, seguridad, regulación y gestión.
+</p>
+
+<br>
+
+<p>
+Mi objetivo es transformar desafíos técnicos en oportunidades
+de crecimiento mediante la combinación de ciencia,
+gestión y tecnología.
+</p>
+
+</div>
+
+<div>
+
+<img
+src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80"
+alt="Laboratorio"
+style="width:100%;border-radius:15px;"
+>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="valor">
+
+<h2 class="section-title">Mi Propuesta de Valor</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ciencia</h3>
+<p>Rigurosidad técnica y pensamiento analítico.</p>
+</div>
+
+<div class="card">
+<h3>Calidad</h3>
+<p>Sistemas orientados a la mejora continua y la excelencia operacional.</p>
+</div>
+
+<div class="card">
+<h3>Innovación</h3>
+<p>Desarrollo de oportunidades y optimización de procesos.</p>
+</div>
+
+<div class="card">
+<h3>Liderazgo</h3>
+<p>Coordinación de equipos y proyectos multidisciplinarios.</p>
+</div>
+
+<div class="card">
+<h3>Formación</h3>
+<p>Transferencia de conocimiento y desarrollo profesional.</p>
+</div>
+
+<div class="card">
+<h3>Tecnología</h3>
+<p>Aplicación de IA y herramientas digitales para la toma de decisiones.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Impacto Profesional</h2>
+
+<div class="metrics">
+
+<div class="metric">
+<h3>25+</h3>
+<p>Años de experiencia</p>
+</div>
+
+<div class="metric">
+<h3>ISO</h3>
+<p>Sistemas de gestión</p>
+</div>
+
+<div class="metric">
+<h3>GMP</h3>
+<p>Calidad y regulación</p>
+</div>
+
+<div class="metric">
+<h3>IA</h3>
+<p>Transformación digital</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="especializacion">
+
+<h2 class="section-title">Áreas de Especialización</h2>
+
+<div class="skills">
+
+<span class="skill">Desarrollo Cosmético</span>
+<span class="skill">Seguridad Cosmética</span>
+<span class="skill">Calidad</span>
+<span class="skill">Asuntos Regulatorios</span>
+<span class="skill">Skin Care</span>
+<span class="skill">Make Up</span>
+<span class="skill">ISO 9001</span>
+<span class="skill">GMP</span>
+<span class="skill">Six Sigma</span>
+<span class="skill">Inteligencia Artificial</span>
+<span class="skill">Liderazgo</span>
+<span class="skill">Docencia</span>
+
+</div>
+
+</section>
+
+<section class="section" id="trayectoria">
+
+<h2 class="section-title">Trayectoria Profesional</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Calidad y Sistemas de Gestión</h3>
+<p>Implementación, fortalecimiento y mejora continua.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Desarrollo e Innovación</h3>
+<p>Liderazgo de proyectos de desarrollo y optimización.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Regulación y Seguridad</h3>
+<p>Cumplimiento normativo y documentación técnica.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Liderazgo Estratégico</h3>
+<p>Gestión de equipos multidisciplinarios.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="ia">
+
+<h2 class="section-title">Innovación e Inteligencia Artificial</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Automatización Documental</h3>
+</div>
+
+<div class="card">
+<h3>Procesos Regulatorios</h3>
+</div>
+
+<div class="card">
+<h3>Análisis de Formulaciones</h3>
+</div>
+
+<div class="card">
+<h3>Gestión del Conocimiento</h3>
+</div>
+
+<div class="card">
+<h3>Herramientas para Laboratorios</h3>
+</div>
+
+<div class="card">
+<h3>Transformación Digital</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact section" id="contacto">
+
+<h2>Contacto</h2>
+
+<br>
+
+<p>
+¿Querés conversar sobre calidad, desarrollo cosmético,
+seguridad de productos, regulación o innovación?
+</p>
+
+<br>
+
+<p>
+📧
+<a href="mailto:laragrabinski@hotmail.com">
+laragrabinski@hotmail.com
+</a>
+</p>
+
+</section>
+
+<footer class="footer">
+
+<p>
+Lara Grabinski · Licenciada en Ciencias Químicas
+</p>
+
+</footer>
+
+</body>
+</html>
